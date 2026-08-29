@@ -4,13 +4,24 @@
 
 % Шрифт для курсовой Times New Roman, размер – 14 пт.
 \setdefaultlanguage[spelling=modern]{russian}
-    \setotherlanguage{english}
-    
-\setmonofont{Times New Roman}
-\setmainfont{Times New Roman} 
-\setromanfont{Times New Roman} 
-\newfontfamily\cyrillicfont{Times New Roman}
+\setotherlanguage{english}
 
+\setmainfont[
+  Ligatures=TeX
+]{Times New Roman}
+
+\newfontfamily\cyrillicfont[
+  Script=Cyrillic,
+  Ligatures=TeX
+]{Times New Roman}
+
+\newfontfamily\englishfont[
+  Script=Latin,
+  Ligatures=TeX
+]{Times New Roman}
+
+% monofont лучше не Times New Roman
+\setmonofont{Courier New}
 
 
 
@@ -53,11 +64,11 @@
 
 % Нумерация рисунков
 \counterwithin{figure}{section}
+\captionsetup[figure]{name=Рисунок, labelsep=period} % по порядку
 
 % Нумерация таблиц
 \counterwithin{table}{section}
 
-\counterwithin{table}{section}
 
 % шрифт для листингов с лигатурами
 \setmonofont{FiraCode-Regular.otf}[
