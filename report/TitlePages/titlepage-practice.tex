@@ -1,0 +1,140 @@
+% !TeX root = ../main.tex
+% Титульный лист со второй страницы forms/practice/Forma otcheta studentov o praktike.doc.
+\newgeometry{left=30mm, right=15mm, top=20mm, bottom=26mm}
+\begin{titlepage}
+  % Данные для заполнения. Пустые поля сохраняют линию для записи от руки.
+  \newcommand{\PracticeFaculty}{Информатика и системы управления}
+  \newcommand{\PracticeDepartment}{Теоретическая информатика и компьютерные технологии}
+  \newcommand{\PracticeKind}{учебной} % учебной или производственной
+  \newcommand{\PracticeStudent}{} % полные фамилия, имя, отчество
+  \newcommand{\PracticeGroup}{}
+  \newcommand{\PracticeType}{} % например, научно-исследовательская работа
+  \newcommand{\PracticeOrganization}{}
+  \newcommand{\PracticeStudentInitials}{} % фамилия и инициалы в строке подписи
+  \newcommand{\PracticeStudentSignature}{}
+  \newcommand{\PracticeSupervisor}{} % фамилия и инициалы
+  \newcommand{\PracticeSupervisorSignature}{}
+  \newcommand{\PracticeGrade}{}
+  \newcommand{\PracticeYear}{\the\year}
+
+  % Оформление титульного листа.
+  \thispagestyle{empty}
+  \setlength{\parindent}{0pt}
+  \setlength{\parskip}{0pt}
+  \linespread{1}\fontsize{11bp}{12.6bp}\selectfont
+
+  % Поле с линией: ширина, значение.
+  \newcommand{\PracticeLine}[2]{%
+    \begin{minipage}[t]{#1}
+      \centering
+      \strut #2\par
+      \vspace{0.1mm}
+      \hrule height 0.4pt
+    \end{minipage}%
+  }
+  % Поле с пояснением под линией: ширина, значение, пояснение.
+  \newcommand{\PracticeField}[3]{%
+    \begin{minipage}[t]{#1}
+      \PracticeLine{\linewidth}{#2}\par
+      \vspace{0.4mm}
+      {\centering\fontsize{11bp}{12.6bp}\selectfont\itshape #3\par}
+    \end{minipage}%
+  }
+
+  % Шапка с гербом, как у титульного листа курсовой работы.
+  \noindent
+  \begin{minipage}[c][31mm][b]{20mm}
+    % У исходного PNG широкие прозрачные поля.
+    \makebox[20mm][l]{\includegraphics[trim=432bp 425bp 358bp 437bp, clip,
+      width=20.5mm, height=23mm]{bmstu-emblem.png}}\par
+    \vspace{2mm}
+  \end{minipage}%
+  \begin{minipage}[c][31mm][c]{145mm}
+    \centering\bfseries
+    Министерство науки и высшего образования Российской Федерации\\
+    Федеральное государственное автономное образовательное учреждение\\
+    высшего образования\\
+    «Московский государственный технический университет\\
+    имени Н.Э. Баумана\\
+    (национальный исследовательский университет)»\\
+    (МГТУ им. Н.Э. Баумана)
+  \end{minipage}\par
+  \vspace{2.65mm}
+  \hrule height 0.4pt
+  \vspace{1.2pt}
+  \hrule height 2.3pt
+
+  \vspace{4.32mm}
+  \begin{tabular}{@{}p{25mm}@{}>{\centering\arraybackslash}p{140mm}@{}}
+    ФАКУЛЬТЕТ & \PracticeFaculty \\
+    \cline{2-2}
+    КАФЕДРА & \PracticeDepartment \\
+    \cline{2-2}
+  \end{tabular}\par
+
+  \vspace{20mm}
+  {\centering\bfseries
+    {\fontsize{22bp}{26bp}\selectfont ОТЧЕТ\par}
+    \vspace{2mm}
+    {\fontsize{20bp}{24bp}\selectfont
+      ПО \MakeUppercase{\PracticeKind} ПРАКТИКЕ\par}
+  }
+
+  \vspace{12mm}
+  \fontsize{14bp}{16.5bp}\selectfont
+  \noindent
+  \begin{minipage}[t]{22mm}
+    \strut Студент
+  \end{minipage}%
+  \PracticeField{143mm}{\PracticeStudent}{фамилия, имя, отчество}\par
+
+  \vspace{5mm}
+  \noindent
+  \begin{minipage}[t]{20mm}
+    \strut Группа
+  \end{minipage}%
+  \PracticeLine{45mm}{\PracticeGroup}\par
+
+  \vspace{5mm}
+  \noindent
+  \begin{minipage}[t]{33mm}
+    \strut Тип практики
+  \end{minipage}%
+  \PracticeLine{132mm}{\PracticeType}\par
+
+  \vspace{5mm}
+  \noindent
+  \begin{minipage}[t]{52mm}
+    \strut Название предприятия
+  \end{minipage}%
+  \PracticeLine{113mm}{\PracticeOrganization}\par
+
+  \vspace{17mm}
+  \noindent
+  \begin{minipage}[t]{72mm}
+    \strut Студент
+  \end{minipage}%
+  \PracticeField{40mm}{\PracticeStudentSignature}{подпись, дата}%
+  \hspace{5mm}%
+  \PracticeField{48mm}{\PracticeStudentInitials}{фамилия, и.о.}\par
+
+  \vspace{6mm}
+  \noindent
+  \begin{minipage}[t]{72mm}
+    \strut Руководитель практики
+  \end{minipage}%
+  \PracticeField{40mm}{\PracticeSupervisorSignature}{подпись, дата}%
+  \hspace{5mm}%
+  \PracticeField{48mm}{\PracticeSupervisor}{фамилия, и.о.}\par
+
+  \vspace{16mm}
+  \noindent
+  \begin{minipage}[t]{20mm}
+    \strut Оценка
+  \end{minipage}%
+  \PracticeLine{85mm}{\PracticeGrade}\par
+
+  \vfill
+  {\centering\itshape\PracticeYear~г.\par}
+\end{titlepage}
+\restoregeometry

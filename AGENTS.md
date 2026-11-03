@@ -40,6 +40,7 @@ report/ - latex код отчета
 ```
 
 Примеры подключения в отчете:
+
 - [картинок](./examples/latex-tutorial.tex#L93)
 - [таблиц](./examples/latex-tutorial.tex#L132)
 - [формул](./examples/latex-tutorial.tex#L183)
