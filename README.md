@@ -21,13 +21,14 @@ sudo apt install -y ttf-mscorefonts-installer
 
 ## Structure
 
-Import chapters to the [content.tex](./src/content.tex) from the [Content](./src/Content/) folder where you write your text.
+Import chapters to the [content.tex](./report/content.tex) from the [Content](./report/Content/) folder where you write your text.
 
-Edit [main.tex](./src/main.tex) to configure the rest.
+Edit [main.tex](./report/main.tex) to configure the rest.
 
-- [src](./src/) - main latex report code
+- [report](./report/) - main latex report code
 - [forms](./forms/) - docx blanks that are needed for coursework
 - [examples](./examples/) - latex hints
+- [titlepages](./report/TitlePages/) - title pages for coursework, lab, etc.
 
 ## Hints
 
@@ -39,7 +40,7 @@ git clean -fX
 
 ## See also
 
-- [forked from here](https://github.com/mirea-ninja/Latex-Template-for-Report-Diploma-Thesis) - more examples and details
+- [forked origin](https://github.com/mirea-ninja/Latex-Template-for-Report-Diploma-Thesis) - more examples and details
 - [VS code setup](https://github.com/mirea-ninja/Latex-Template-for-Report-Diploma-Thesis/issues/16)
 - [typst template](https://github.com/pluttan/typst-bmstu)
 - [curated list of templates for BMSTU](https://github.com/TonitaN/Blanks-4LaTeX)

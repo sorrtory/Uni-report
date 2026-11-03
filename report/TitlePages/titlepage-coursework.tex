@@ -1,0 +1,121 @@
+% !TeX root = ../main.tex
+% Титульный лист курсовой работы по образцу COURSEWORK_TITLEPAGE.
+\newgeometry{left=30mm, right=15mm, top=20mm, bottom=26mm}
+\begin{titlepage}
+  % Данные для заполнения. Пустые поля сохраняют линию для записи от руки.
+  \newcommand{\CourseworkFaculty}{Информатика и системы управления}
+  \newcommand{\CourseworkDepartment}{Теоретическая информатика и компьютерные технологии}
+  \newcommand{\CourseworkTopic}{Название темы курсовой работы}
+  \newcommand{\CourseworkGroup}{}
+  \newcommand{\CourseworkStudent}{}
+  \newcommand{\CourseworkStudentSignature}{}
+  \newcommand{\CourseworkSupervisor}{}
+  \newcommand{\CourseworkSupervisorSignature}{}
+  \newcommand{\CourseworkGrade}{}
+  \newcommand{\CourseworkYear}{\the\year}
+  % Тема переносится автоматически; для явного переноса используйте \\.
+  % В блоке темы предусмотрено пять строк.
+
+  % Оформление титульного листа.
+  \thispagestyle{empty}
+  \setlength{\parindent}{0pt}
+  \setlength{\parskip}{0pt}
+  \linespread{1}\fontsize{11bp}{12.6bp}\selectfont
+
+  % Поле с линией и пояснением под ней: ширина, значение, пояснение.
+  \newcommand{\CourseworkField}[3]{%
+    \begin{minipage}[t]{#1}
+      \centering
+      \strut #2\par
+      \vspace{0.1mm}
+      \hrule height 0.4pt
+      \vspace{0.4mm}
+      {\fontsize{10bp}{11bp}\selectfont #3\par}
+    \end{minipage}%
+  }
+
+  % Шапка с гербом.
+  \noindent
+  \begin{minipage}[c][31mm][b]{20mm}
+    % У исходного PNG широкие прозрачные поля.
+    \makebox[20mm][l]{\includegraphics[trim=432bp 425bp 358bp 437bp, clip,
+      width=20.5mm, height=23mm]{bmstu-emblem.png}}\par
+    \vspace{2mm}
+  \end{minipage}%
+  \begin{minipage}[c][31mm][c]{145mm}
+    \centering\bfseries
+    Министерство науки и высшего образования Российской Федерации\\
+    Федеральное государственное автономное образовательное учреждение\\
+    высшего образования\\
+    «Московский государственный технический университет\\
+    имени Н.Э. Баумана\\
+    (национальный исследовательский университет)»\\
+    (МГТУ им. Н.Э. Баумана)
+  \end{minipage}\par
+  \vspace{2.65mm}
+  \hrule height 0.4pt
+  \vspace{1.2pt}
+  \hrule height 2.3pt
+
+  \vspace{4.32mm}
+  \begin{tabular}{@{}p{25mm}@{}>{\centering\arraybackslash}p{140mm}@{}}
+    ФАКУЛЬТЕТ & \CourseworkFaculty \\
+    \cline{2-2}
+    КАФЕДРА & \CourseworkDepartment \\
+    \cline{2-2}
+  \end{tabular}\par
+
+  \vspace{7.1mm}
+  {\centering
+    {\fontsize{22bp}{26bp}\selectfont\bfseries КУРСОВАЯ РАБОТА\par}
+    \vspace{4.5mm}
+    {\fontsize{20bp}{23.5bp}\selectfont\bfseries\itshape НА ТЕМУ:\par}
+  }
+
+  \vspace{11.1mm}
+  % Линейки совпадают с шагом строк, в том числе при автоматическом переносе.
+  \begin{minipage}[t][41.5mm][t]{\linewidth}
+    \fontsize{20bp}{23.5bp}\selectfont\bfseries\itshape
+    \setlength{\unitlength}{1bp}
+    \noindent\makebox[0pt][l]{%
+      \begin{picture}(0,0)
+        \multiput(0,-9.2)(0,-23.5){5}{\rule{\linewidth}{0.4pt}}
+      \end{picture}%
+    }%
+    \parbox[t]{\linewidth}{\centering\CourseworkTopic\par}
+  \end{minipage}\par
+
+  \vspace{7.1mm}
+  % Студент: группа, подпись и дата, инициалы и фамилия.
+  \noindent
+  \begin{minipage}[t]{51mm}
+    \strut Студент
+  \end{minipage}%
+  \CourseworkField{30mm}{\CourseworkGroup}{(группа)}%
+  \hspace{5mm}%
+  \CourseworkField{37.5mm}{\CourseworkStudentSignature}{(подпись, дата)}%
+  \hspace{5mm}%
+  \CourseworkField{36.5mm}{\CourseworkStudent}{(И.О. Фамилия)}\par
+
+  \vspace{0.1mm}
+  \noindent
+  \begin{minipage}[b]{86mm}
+    \strut Руководитель курсовой\\работы
+  \end{minipage}%
+  \CourseworkField{37.5mm}{\CourseworkSupervisorSignature}{(подпись, дата)}%
+  \hspace{5mm}%
+  \CourseworkField{36.5mm}{\CourseworkSupervisor}{(И.О. Фамилия)}\par
+
+  \vspace{36.3mm}
+  \noindent\makebox[15mm][l]{\hspace{1mm}Оценка}%
+  \begin{minipage}[t]{150mm}
+    \centering\strut\CourseworkGrade\par
+    \vspace{1.2mm}
+    \hrule height 0.4pt
+  \end{minipage}\par
+
+  \vfill
+  {\centering\fontsize{14bp}{16bp}\selectfont\itshape
+    \CourseworkYear~г.\par}
+\end{titlepage}
+\restoregeometry
