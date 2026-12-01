@@ -1,0 +1,53 @@
+% Adapted from the Mubeamer example by Vít Novotný and Aleš Křenek (CC BY 4.0).
+% https://www.overleaf.com/latex/templates/a-beamer-theme-for-the-masaryk-university-in-brno/cgqkfqcbsgcx
+% The title slide uses the deck's institution and the shared XeLaTeX fonts.
+\useoutertheme{infolines}
+\useinnertheme[shadow=true]{rounded}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[square]
+\setbeamersize{text margin left=5mm,text margin right=5mm}
+
+\definecolor{MubeamerBlue}{HTML}{0000DC}
+\definecolor{MubeamerOrange}{HTML}{A65E00}
+\setbeamercolor{structure}{fg=MubeamerBlue}
+\setbeamercolor{alerted text}{fg=MubeamerOrange}
+\setbeamercolor{example text}{fg=black!60}
+\setbeamercolor{section in head/foot}{fg=MubeamerBlue,bg=white}
+\setbeamercolor{subsection in head/foot}{fg=MubeamerBlue,bg=white}
+\setbeamercolor{footline}{fg=MubeamerBlue,bg=white}
+\setbeamercolor{block title}{fg=white,bg=MubeamerBlue}
+\setbeamercolor{block body}{fg=black,bg=MubeamerBlue!10!white}
+\setbeamercolor{block title alerted}{fg=white,bg=MubeamerOrange}
+\setbeamercolor{block body alerted}{fg=black,bg=MubeamerOrange!10!white}
+\setbeamercolor{block title example}{fg=white,bg=black!60}
+\setbeamercolor{block body example}{fg=black,bg=black!8}
+
+\setbeamerfont{title}{size=\LARGE,series=\bfseries}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamerfont{institute}{size=\small,series=\bfseries}
+\setbeamerfont{author}{size=\small,series=\bfseries}
+\setbeamerfont{date}{size=\footnotesize}
+
+\setbeamertemplate{title page}{%
+    \begin{minipage}[t][.8\paperheight][s]{\textwidth}
+        \raggedright
+        {\usebeamerfont{institute}\color{MubeamerBlue}\insertinstitute\par}
+        \vfill
+        {\usebeamerfont{title}\color{MubeamerBlue}\inserttitle\par}
+        {\usebeamerfont{subtitle}\insertsubtitle\par}
+        \vfill
+        {\usebeamerfont{author}\insertauthor\par}
+        \medskip
+        {\usebeamerfont{date}\insertdate\par}
+    \end{minipage}%
+}
+
+\setbeamertemplate{footline}{%
+    \ifnum\insertpagenumber>1\relax
+        \begin{beamercolorbox}[wd=\paperwidth,ht=2ex,dp=1ex,leftskip=5mm,rightskip=5mm]{footline}
+            \tiny\insertshortauthor\enspace\textbullet\enspace\insertshorttitle
+            \enspace\textbullet\enspace\insertshortdate
+            \hfill\insertframenumber\,/\,\inserttotalframenumber
+        \end{beamercolorbox}%
+    \fi
+}

@@ -2,6 +2,8 @@
 
 Latex bootstrap template for BMSTU lab reports, courseworks, etc.
 
+For help writing a report or presentation, see [AGENTS.md](./AGENTS.md).
+
 ## Setup
 
 Install `latex workshop` vs code extension. Configure it to use xelatex and enable hot reload in [settings](./.vscode/settings.json).
@@ -38,6 +40,14 @@ One slide per file in [Content/](./presentation/Content/), ordered in [content.t
 ```bash
 latexmk -cd -xelatex presentation/main.tex
 ```
+
+### Themes
+
+When adding or updating a theme, build its `example.pdf` from the shared slides. List new themes below with links to their PDF and source.
+
+- IU9 Advanced · [PDF example](./presentation/Themes/IU9advanced/example.pdf) · [Source](https://github.com/TonitaN/Blanks-4LaTeX)
+- Metropolis · [PDF example](./presentation/Themes/Metropolis/example.pdf) · [Original theme](https://github.com/matze/mtheme) · [Overleaf variant](https://www.overleaf.com/latex/templates/beamer-metropolis-theme-ncstate-version/ghbrstvqbhpg)
+- Mubeamer · [PDF example](./presentation/Themes/Mubeamer/example.pdf) · [Original theme](https://gitlab.fi.muni.cz/external_relations/document_templates/mubeamer)
 
 ## Hints
 
