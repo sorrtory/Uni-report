@@ -19,16 +19,25 @@ sudo apt install -y texlive-full
 sudo apt install -y ttf-mscorefonts-installer
 ```
 
-## Structure
+## Report
 
 Import chapters to the [content.tex](./report/content.tex) from the [Content](./report/Content/) folder where you write your text.
 
 Edit [main.tex](./report/main.tex) to configure the rest.
 
 - [report](./report/) - main latex report code
+- [presentation](./presentation/) - Beamer presentation template
 - [forms](./forms/) - docx blanks that are needed for coursework
 - [examples](./examples/) - latex hints
 - [titlepages](./report/TitlePages/) - title pages for coursework, lab, etc.
+
+## Presentation
+
+One slide per file in [Content/](./presentation/Content/), ordered in [content.tex](./presentation/content.tex). Put slide images in [Images/](./presentation/Images/) and select the theme in [main.tex](./presentation/main.tex).
+
+```bash
+latexmk -cd -xelatex presentation/main.tex
+```
 
 ## Hints
 
