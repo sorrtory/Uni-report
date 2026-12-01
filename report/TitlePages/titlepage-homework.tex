@@ -1,0 +1,89 @@
+% !TeX root = ../main.tex
+% Титульный лист домашнего задания.
+\newgeometry{left=30mm, right=15mm, top=20mm, bottom=26mm}
+\begin{titlepage}
+  \newcommand{\HomeworkFaculty}{Информатика и системы управления}
+  \newcommand{\HomeworkDepartment}{Теоретическая информатика и компьютерные технологии}
+  \newcommand{\HomeworkNumber}{\rule{10mm}{0.4pt}}
+  \newcommand{\HomeworkDiscipline}{Название дисциплины}
+  \newcommand{\HomeworkTopic}{Название темы}
+  \newcommand{\HomeworkVariant}{\rule{10mm}{0.4pt}}
+  \newcommand{\HomeworkGroup}{\rule{20mm}{0.4pt}}
+  \newcommand{\HomeworkStudent}{И.\,О. Фамилия}
+  \newcommand{\HomeworkTeacher}{И.\,О. Фамилия}
+  \newcommand{\HomeworkYear}{\the\year}
+
+  \thispagestyle{empty}
+  \setlength{\parindent}{0pt}
+  \setlength{\parskip}{0pt}
+  \linespread{1}\fontsize{11bp}{12.6bp}\selectfont
+
+  \newcommand{\HomeworkSignature}{%
+    \begin{minipage}[t]{37.5mm}
+      \centering
+      \strut\par
+      \vspace{0.1mm}
+      \hrule height 0.4pt
+      \vspace{0.4mm}
+      {\fontsize{10bp}{11bp}\selectfont (подпись, дата)\par}
+    \end{minipage}%
+  }
+
+  % Шапка с гербом.
+  \noindent
+  \begin{minipage}[c][31mm][b]{20mm}
+    % У исходного PNG широкие прозрачные поля.
+    \makebox[20mm][l]{\includegraphics[trim=432bp 425bp 358bp 437bp, clip,
+      width=20.5mm, height=23mm]{bmstu-emblem.png}}\par
+    \vspace{2mm}
+  \end{minipage}%
+  \begin{minipage}[c][31mm][c]{145mm}
+    \centering\bfseries
+    Министерство науки и высшего образования Российской Федерации\\
+    Федеральное государственное автономное образовательное учреждение\\
+    высшего образования\\
+    «Московский государственный технический университет\\
+    имени Н.Э. Баумана\\
+    (национальный исследовательский университет)»\\
+    (МГТУ им. Н.Э. Баумана)
+  \end{minipage}\par
+  \vspace{2.65mm}
+  \hrule height 0.4pt
+  \vspace{1.2pt}
+  \hrule height 2.3pt
+
+  \vspace{4.32mm}
+  \begin{tabular}{@{}p{25mm}@{}>{\centering\arraybackslash}p{140mm}@{}}
+    ФАКУЛЬТЕТ & \HomeworkFaculty \\
+    \cline{2-2}
+    КАФЕДРА & \HomeworkDepartment \\
+    \cline{2-2}
+  \end{tabular}\par
+
+  \vspace{23mm}
+  {\centering
+    {\fontsize{22bp}{26bp}\selectfont\bfseries
+      ДОМАШНЕЕ ЗАДАНИЕ №~\HomeworkNumber\par}
+    \vspace{10mm}
+    {\fontsize{20bp}{24bp}\selectfont\bfseries\itshape
+      По дисциплине\\
+      «\HomeworkDiscipline»\par}
+    \vspace{10mm}
+    {\fontsize{20bp}{24bp}\selectfont\bfseries\itshape НА ТЕМУ:\par}
+    \vspace{3mm}
+    {\fontsize{18bp}{22bp}\selectfont «\HomeworkTopic»\par}
+    \vspace{10mm}
+    {\fontsize{18bp}{22bp}\selectfont Вариант~\HomeworkVariant\par}
+  }
+
+  \vspace{22mm}
+  \begin{tabular}{@{}p{80mm}@{}p{37.5mm}@{\hspace{5mm}}p{42.5mm}@{}}
+    Студент группы \HomeworkGroup & \HomeworkSignature & \HomeworkStudent \\[4mm]
+    Преподаватель & \HomeworkSignature & \HomeworkTeacher \\
+  \end{tabular}\par
+
+  \vfill
+  {\centering\fontsize{14bp}{16bp}\selectfont\itshape
+    \HomeworkYear~г.\par}
+\end{titlepage}
+\restoregeometry

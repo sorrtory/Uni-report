@@ -43,4 +43,4 @@ git clean -fX
 - [forked origin](https://github.com/mirea-ninja/Latex-Template-for-Report-Diploma-Thesis) - more examples and details
 - [VS code setup](https://github.com/mirea-ninja/Latex-Template-for-Report-Diploma-Thesis/issues/16)
 - [typst template](https://github.com/pluttan/typst-bmstu)
-- [curated list of templates for BMSTU](https://github.com/TonitaN/Blanks-4LaTeX)
+- [Blanks-4LaTeX](https://github.com/TonitaN/Blanks-4LaTeX) - BMSTU LaTeX templates, including **title pages**.
