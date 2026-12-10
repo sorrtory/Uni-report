@@ -35,7 +35,7 @@ Edit [main.tex](./report/main.tex) to configure the rest.
 
 ## Presentation
 
-One slide per file in [Content/](./presentation/Content/), ordered in [content.tex](./presentation/content.tex). Put slide images in [Images/](./presentation/Images/) and select the theme in [main.tex](./presentation/main.tex).
+One slide per file in [Content/](./presentation/Content/), ordered in [content.tex](./presentation/content.tex). Edit the title slide in [aa_title.tex](./presentation/Content/aa_title.tex) and the script in [speech.md](./presentation/speech.md). Put slide images in [Images/](./presentation/Images/) and select the theme in [main.tex](./presentation/main.tex).
 
 ```bash
 latexmk -cd -xelatex presentation/main.tex
